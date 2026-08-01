@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Accessibility, Bionic & Voice Reader",
+  "version": "2.0",
+  "description": "Color themes, Bionic Reading, Selected Text Audio, and Voice Commands for Web Navigation.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

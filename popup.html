@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      width: 190px;
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      background: #f4f4f4;
+    }
+    h4 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #666;
+      margin-bottom: 6px;
+      text-align: left;
+    }
+    .section {
+      margin-bottom: 10px;
+    }
+    button {
+      width: 100%;
+      padding: 7px;
+      margin: 2px 0;
+      border: none;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: transform 0.1s, opacity 0.2s;
+    }
+    button:hover {
+      opacity: 0.9;
+      transform: scale(0.98);
+    }
+    .dark-text { color: #000000 !important; }
+    .light-text { color: #FFFFFF !important; }
+    
+    .bionic-btn { background: #2e86de; color: #FFFFFF; }
+    .voice-btn { background: #ff9f43; color: #FFFFFF; }
+    .stop-btn { background: #ee5253; color: #FFFFFF; margin-top: 2px; }
+
+    .reset-btn {
+      background: #e0e0e0;
+      color: #333333;
+      border: 1px solid #ccc;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- VIBGYOR Section -->
+  <div class="section">
+    <h4>VIBGYOR Colors</h4>
+    <button style="background: #8B00FF;" class="light-text" data-bg="#8B00FF" data-text="#FFFFFF">Violet</button>
+    <button style="background: #4B0082;" class="light-text" data-bg="#4B0082" data-text="#FFFFFF">Indigo</button>
+    <button style="background: #0000FF;" class="light-text" data-bg="#0000FF" data-text="#FFFFFF">Blue</button>
+    <button style="background: #00FF00;" class="dark-text" data-bg="#00FF00" data-text="#000000">Green</button>
+    <button style="background: #FFFF00;" class="dark-text" data-bg="#FFFF00" data-text="#000000">Yellow</button>
+    <button style="background: #FF7F00;" class="dark-text" data-bg="#FF7F00" data-text="#000000">Orange</button>
+    <button style="background: #FF0000;" class="light-text" data-bg="#FF0000" data-text="#FFFFFF">Red</button>
+  </div>
+
+  <!-- Special Modes -->
+  <div class="section">
+    <h4>Special Modes</h4>
+    <button style="background: #000000;" class="light-text" data-bg="#000000" data-text="#E0E0E0">Black</button>
+    <button style="background: #FFFFFF;" class="dark-text" data-bg="#FFFFFF" data-text="#121212">White</button>
+    <button style="background: #121212; color: #00E676;" data-bg="#121212" data-text="#E0E0E0">🌙 Dark Mode</button>
+    <button style="background: #231F20; color: #FFB74D;" data-bg="#231F20" data-text="#F5E6C8">🦉 Night Mode</button>
+  </div>
+
+  <!-- Reading & Voice Assist -->
+  <div class="section">
+    <h4>Voice & Reading</h4>
+    <button class="bionic-btn" id="bionicBtn">⚡ Toggle Bionic</button>
+    <button class="voice-btn" id="voiceCmdBtn">🎙️ Start Voice Command</button>
+    <button class="stop-btn" id="stopAudioBtn">🔇 Stop Audio</button>
+  </div>
+
+  <!-- Reset Button -->
+  <button class="reset-btn" id="resetBtn">🔄 Reset Original</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
